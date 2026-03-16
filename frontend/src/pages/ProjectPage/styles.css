@@ -1,0 +1,13 @@
+.project-page { min-height: 100vh; background: #f5f5f5; }
+.project-header { background: #fff; padding: 0 24px; display: flex; align-items: center; justify-content: space-between; box-shadow: 0 2px 8px rgba(0,0,0,0.06); height: 64px; }
+.file-sider { background: #fff; border-right: 1px solid #f0f0f0; overflow: hidden; }
+.sider-content { height: 100%; display: flex; flex-direction: column; }
+.sider-header { padding: 16px; border-bottom: 1px solid #f0f0f0; }
+.toc-sider { background: #fff; border-left: 1px solid #f0f0f0; overflow-y: auto; }
+.content-area { background: #fff; min-height: calc(100vh - 64px); }
+.desktop-only { display: block; }
+.toc-toggle { display: none; }
+@media (max-width: 992px) {
+  .desktop-only { display: none; }
+  .toc-toggle { display: inline-flex; }
+}
